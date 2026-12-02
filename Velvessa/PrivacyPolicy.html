@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+  <style>
+    :root {
+      --bg: #1F1A1C;
+      --card: #2E2629;
+      --text: #F8F0EB;
+      --muted: #9E8F8C;
+      --accent: #C29485;
+      --stroke: #4A4246;
+    }
+  @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #FAF5F0;
+        --card: #FFFBF7;
+        --text: #42383A;
+        --muted: #8A7F7C;
+        --accent: #A88075;
+        --stroke: #E8D9CE;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px 20px 40px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--text);
+      background: var(--bg);
+      -webkit-text-size-adjust: 100%;
+    }
+    h1 {
+      font-size: 22px;
+      font-weight: 700;
+      margin: 0 0 6px;
+      letter-spacing: -0.02em;
+    }
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 0.5px solid var(--stroke);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      font-size: 15px;
+      font-weight: 600;
+      margin: 0 0 8px;
+      color: var(--accent);
+    }
+    p { margin: 0 0 10px; color: var(--muted); }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+    }
+    li { margin-bottom: 6px; }
+    .pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--accent) 18%, transparent);
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+  <p class="eyebrow">Privacy · On-Device Only</p>
+  <h1>Privacy Policy</h1>
+  <span class="pill">100% on-device</span>
+
+  <div class="card">
+    <h2>What we do</h2>
+    <p>Velvessa reads EXIF, IPTC, and related metadata from photos <em>only on your iPhone</em> so you can review and remove selected fields. We never modify originals in your library—we create new clean copies for you to save or share.</p>
+  </div>
+
+  <div class="card">
+    <h2>What we do not do</h2>
+    <ul>
+      <li>Upload photos or metadata to the internet</li>
+      <li>Require accounts or cloud sync</li>
+      <li>Request unrelated permissions such as Location or Camera</li>
+      <li>Store your images or cleaning history on servers</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Photo library access</h2>
+    <p>Read access lets you pick photos and parse metadata. Write access is used solely to save cleaned copies back to your library.</p>
+  </div>
+
+  <div class="card">
+    <h2>Presets & local data</h2>
+    <p>Saved presets are toggle settings stored locally in Core Data. They do not contain image pixels. Uninstalling the app removes this data.</p>
+  </div>
+
+  <div class="card">
+    <h2>Product scope</h2>
+    <p>Velvessa is a <strong style="color:var(--text)">privacy utility</strong>, not a gallery, editor, or social network. We focus on transparency and controlled metadata removal before sharing.</p>
+  </div>
+
+  <p style="font-size:12px;text-align:center;margin-top:24px;color:var(--muted)">Questions? Contact the developer via the App Store product page.</p>
+</body>
+</html>

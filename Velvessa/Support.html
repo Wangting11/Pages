@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+  <meta name="description" content="Velvessa — technical support, FAQ, and contact for the on-device photo metadata privacy app."/>
+  <title>Velvessa — Technical Support</title>
+  <style>
+    :root {
+      --bg: #1F1A1C;
+      --card: #2E2629;
+      --text: #F8F0EB;
+      --muted: #9E8F8C;
+      --accent: #D9AD9E;
+      --stroke: #4A4246;
+      --link: #E8C4B8;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #FAF5F0;
+        --card: #FFFBF7;
+        --text: #42383A;
+        --muted: #8A7F7C;
+        --accent: #A88075;
+        --stroke: #E8D9CE;
+        --link: #8B5E52;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px 20px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--text);
+      background: var(--bg);
+      -webkit-text-size-adjust: 100%;
+      max-width: 640px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    h1 {
+      font-size: 22px;
+      font-weight: 700;
+      margin: 0 0 6px;
+      letter-spacing: -0.02em;
+    }
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 0.5px solid var(--stroke);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      font-size: 15px;
+      font-weight: 600;
+      margin: 0 0 8px;
+      color: var(--accent);
+    }
+    h3 {
+      font-size: 14px;
+      font-weight: 600;
+      margin: 14px 0 6px;
+      color: var(--text);
+    }
+  h3:first-child { margin-top: 0; }
+    p { margin: 0 0 10px; color: var(--muted); }
+    p:last-child { margin-bottom: 0; }
+    ul, ol {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--link);
+      font-weight: 500;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--accent) 18%, transparent);
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .contact-box {
+      text-align: center;
+      padding: 20px 16px;
+    }
+    .contact-box a {
+      font-size: 17px;
+      font-weight: 600;
+      word-break: break-all;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      color: var(--text);
+    }
+    .updated {
+      font-size: 12px;
+      text-align: center;
+      margin-top: 28px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <p class="eyebrow">Velvessa · Support</p>
+  <h1>Technical Support</h1>
+  <span class="pill">On-device only · No account</span>
+
+  <div class="card contact-box">
+    <h2>Contact us</h2>
+    <p>For bugs, purchase questions, or privacy inquiries, email:</p>
+    <p><a href="mailto:support@velvessa.com">support@velvessa.com</a></p>
+    <p style="font-size:13px;margin-top:12px">We typically reply within 2 business days. Include your iOS version and a short description of the issue.</p>
+  </div>
+
+  <div class="card">
+    <h2>About Velvessa</h2>
+    <p>Velvessa helps you inspect and remove selected embedded metadata (GPS, capture time, camera/device tags, embedded thumbnails, IPTC/XMP) from photos <strong style="color:var(--text)">on your iPhone</strong>. Originals in your library are not modified; the app produces new cleaned copies for you to save or share.</p>
+  </div>
+
+  <div class="card">
+    <h2>Requirements</h2>
+    <ul>
+      <li>iPhone or iPad running <strong style="color:var(--text)">iOS 16</strong> or later</li>
+      <li>Photo Library permission (read to pick photos; add permission to save clean copies)</li>
+      <li>No internet connection required for cleaning or batch processing</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>FAQ</h2>
+
+    <h3>Does Velvessa upload my photos?</h3>
+    <p>No. All parsing and metadata removal runs locally with Image I/O on your device. We do not operate servers that receive your images or metadata.</p>
+
+    <h3>Will my original photos be changed?</h3>
+    <p>No. Velvessa never writes back to the original asset. Cleaned files are new copies when you tap Save to Photos or use Share.</p>
+
+    <h3>Which formats are supported?</h3>
+    <p>Common formats include HEIC, JPEG, and PNG. Unsupported or unreadable files are marked in batch mode and skipped from processing.</p>
+
+    <h3>What is batch mode?</h3>
+    <p>Select two to thirty photos to scan, apply a preset, and process in sequence. Review per-file risk and metadata diffs before saving or sharing results.</p>
+
+    <h3>Why does the app ask for photo access?</h3>
+    <p><code>NSPhotoLibraryUsageDescription</code> — pick photos and read metadata.<br/>
+    <code>NSPhotoLibraryAddUsageDescription</code> — save cleaned copies only.</p>
+
+    <h3>Presets and “Modified” on the detail screen</h3>
+    <p>Built-in and custom presets store toggle settings locally (Core Data). Changing toggles after loading a preset shows <em>Modified</em> until you save a new preset or overwrite an existing custom one.</p>
+
+    <h3>Cleaning finished but I still see metadata</h3>
+    <p>Only categories you enabled are removed. Check the verification / diff screen for what remained. Some files may not expose certain tags, or another app may re-embed metadata after export.</p>
+
+    <h3>App crashes or won’t build after an update</h3>
+    <p>Force-quit and relaunch. If the issue persists, delete and reinstall (custom presets are removed on uninstall). Email support with device model, iOS version, and steps to reproduce.</p>
+  </div>
+
+  <div class="card">
+    <h2>When contacting support, please include</h2>
+    <ol>
+      <li>Device model (e.g. iPhone 15 Pro)</li>
+      <li>iOS version (Settings → General → About)</li>
+      <li>Velvessa version (Settings in app or App Store)</li>
+      <li>Single photo or batch, and format if known (HEIC/JPG)</li>
+      <li>Screenshots if the UI shows an error message</li>
+    </ol>
+    <p>Please do <strong style="color:var(--text)">not</strong> attach original photos with sensitive GPS unless you are comfortable sharing them for debugging.</p>
+  </div>
+
+  <p class="updated">Last updated: December 2025 · Velvessa Metadata Privacy</p>
+</body>
+</html>
