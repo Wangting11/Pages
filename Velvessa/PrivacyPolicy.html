@@ -11,8 +11,9 @@
       --muted: #9E8F8C;
       --accent: #C29485;
       --stroke: #4A4246;
+      --link: #E8C4B8;
     }
-  @media (prefers-color-scheme: light) {
+    @media (prefers-color-scheme: light) {
       :root {
         --bg: #FAF5F0;
         --card: #FFFBF7;
@@ -20,6 +21,7 @@
         --muted: #8A7F7C;
         --accent: #A88075;
         --stroke: #E8D9CE;
+        --link: #8B5E52;
       }
     }
     * { box-sizing: border-box; }
@@ -68,6 +70,8 @@
       color: var(--muted);
     }
     li { margin-bottom: 6px; }
+    a { color: var(--link); font-weight: 500; text-decoration: none; }
+    a:hover { text-decoration: underline; }
     .pill {
       display: inline-block;
       font-size: 11px;
@@ -78,43 +82,69 @@
       color: var(--accent);
       margin-bottom: 12px;
     }
+    .footer {
+      font-size: 12px;
+      text-align: center;
+      margin-top: 24px;
+      color: var(--muted);
+    }
   </style>
 </head>
 <body>
-  <p class="eyebrow">Privacy · On-Device Only</p>
+  <p class="eyebrow">Velvessa · Privacy</p>
   <h1>Privacy Policy</h1>
-  <span class="pill">100% on-device</span>
+  <span class="pill">On-device processing</span>
+
+  <div class="card">
+    <h2>Summary</h2>
+    <p>Velvessa (<strong style="color:var(--text)">com.exitcleaner.velvessa</strong>) helps you inspect and remove selected embedded metadata from photos on your iPhone. We do not run servers that receive your images. We do not use analytics or advertising trackers.</p>
+  </div>
 
   <div class="card">
     <h2>What we do</h2>
-    <p>Velvessa reads EXIF, IPTC, and related metadata from photos <em>only on your iPhone</em> so you can review and remove selected fields. We never modify originals in your library—we create new clean copies for you to save or share.</p>
+    <p>On your device, the app reads EXIF, IPTC, XMP, and related tags so you can review them, choose categories to remove, and export new clean copies. Single-photo and batch flows stay on the phone. Original photos in your library are not modified.</p>
   </div>
 
   <div class="card">
     <h2>What we do not do</h2>
     <ul>
-      <li>Upload photos or metadata to the internet</li>
-      <li>Require accounts or cloud sync</li>
-      <li>Request unrelated permissions such as Location or Camera</li>
-      <li>Store your images or cleaning history on servers</li>
+      <li>Upload photos or metadata for processing or storage</li>
+      <li>Require an account, sign-in, or cloud sync</li>
+      <li>Access Location, Camera, Microphone, or Contacts</li>
+      <li>Track you across apps or websites</li>
+      <li>Sell or share personal data</li>
     </ul>
   </div>
 
   <div class="card">
-    <h2>Photo library access</h2>
-    <p>Read access lets you pick photos and parse metadata. Write access is used solely to save cleaned copies back to your library.</p>
+    <h2>Photo library</h2>
+    <p><strong style="color:var(--text)">Read access</strong> — you pick photos; metadata is parsed locally.<br/>
+    <strong style="color:var(--text)">Add access</strong> — save cleaned copies as new items in your library only.</p>
   </div>
 
   <div class="card">
-    <h2>Presets & local data</h2>
-    <p>Saved presets are toggle settings stored locally in Core Data. They do not contain image pixels. Uninstalling the app removes this data.</p>
+    <h2>Network use</h2>
+    <p>Cleaning and scanning work offline. The app may request HTTPS to display this privacy policy from our public page when online. If that request fails, this bundled copy is shown instead. No photo bytes are sent over the network.</p>
   </div>
 
   <div class="card">
-    <h2>Product scope</h2>
-    <p>Velvessa is a <strong style="color:var(--text)">privacy utility</strong>, not a gallery, editor, or social network. We focus on transparency and controlled metadata removal before sharing.</p>
+    <h2>Data stored on your device</h2>
+    <p>Saved presets (toggle settings) live in local Core Data. Optional preferences use UserDefaults. None of this contains image pixels. Deleting the app removes this data.</p>
   </div>
 
-  <p style="font-size:12px;text-align:center;margin-top:24px;color:var(--muted)">Questions? Contact the developer via the App Store product page.</p>
+  <div class="card">
+    <h2>Children</h2>
+    <p>Velvessa is not directed at children under 13. We do not knowingly collect information from children.</p>
+  </div>
+
+  <div class="card">
+    <h2>Changes</h2>
+    <p>We may update this policy. The in-app page loads the latest published version when available; material changes will be reflected on our policy URL.</p>
+  </div>
+
+  <p class="footer">
+    Last updated: December 2026<br/>
+    Contact: <a href="mailto:support@velvessa.com">support@velvessa.com</a>
+  </p>
 </body>
 </html>
